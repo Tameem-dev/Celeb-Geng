@@ -1,0 +1,8 @@
+.wrap { min-height: 100svh; display: grid; place-items: center; padding: 120px 18px 60px; background: radial-gradient(50% 50% at 50% 0%, rgba(245, 184, 0, 0.12), transparent 70%); }
+.box { width: min(440px, 100%); }
+.box img { width: 130px; margin: 0 auto 10px; mix-blend-mode: lighten; }
+.box h1 { text-align: center; text-transform: uppercase; font-size: 2rem; margin-bottom: 6px; }
+.sub { text-align: center; color: var(--c-white-dim); margin-bottom: 26px; font-size: 0.92rem; }
+.card { background: var(--c-panel); border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 28px; }
+.foot { text-align: center; margin-top: 18px; font-size: 0.9rem; color: var(--c-white-dim); }
+.forgot { display: block; text-align: right; font-size: 0.82rem; margin: -6px 0 16px; }

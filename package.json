@@ -1,0 +1,15 @@
+{
+  "name": "celeb-geng",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "setup": "npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend install --include=dev && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "test:payments": "npm --prefix backend run test:payments"
+  }
+}

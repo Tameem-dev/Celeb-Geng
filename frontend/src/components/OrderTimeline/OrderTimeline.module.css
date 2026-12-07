@@ -1,0 +1,23 @@
+.steps { display: flex; justify-content: space-between; gap: 6px; margin: 6px 0 24px; position: relative; }
+.steps li { flex: 1; display: grid; justify-items: center; gap: 8px; position: relative; text-align: center; color: var(--c-white-dim); }
+.steps li:not(:last-child)::after { content: ""; position: absolute; top: 15px; left: calc(50% + 18px); right: calc(-50% + 18px); height: 2px; background: var(--c-border-strong); }
+.steps li.done:not(:last-child)::after { background: var(--c-accent); }
+.dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--c-panel-2); border: 2px solid var(--c-border-strong); font-size: 0.8rem; font-weight: 700; position: relative; z-index: 1; }
+.done .dot { background: var(--c-accent); border-color: var(--c-accent); color: #0a0a0a; }
+.current .dot { box-shadow: 0 0 0 6px var(--c-accent-glow); }
+.done { color: var(--c-white); }
+.label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.2; }
+.track { font-size: 0.9rem; color: var(--c-white-dim); margin-bottom: 18px; }
+.track b { color: var(--c-white); }
+.log { display: grid; gap: 10px; border-top: 1px solid var(--c-border); padding-top: 16px; }
+.log li { display: grid; grid-template-columns: 130px 1fr; gap: 12px; font-size: 0.88rem; color: var(--c-white-dim); }
+.when { font-family: var(--font-mono); font-size: 0.74rem; }
+.log b { color: var(--c-white); font-weight: 600; }
+/* Phones: six steps don't fit side by side, so stack them vertically with the line running down. */
+@media (max-width: 600px) {
+  .steps { flex-direction: column; gap: 14px; }
+  .steps li { display: flex; align-items: center; gap: 14px; text-align: left; justify-items: start; }
+  .steps li:not(:last-child)::after { top: 34px; bottom: -12px; left: 15px; right: auto; width: 2px; height: auto; }
+  .label { font-size: 0.78rem; }
+  .log li { grid-template-columns: 1fr; gap: 2px; }
+}
