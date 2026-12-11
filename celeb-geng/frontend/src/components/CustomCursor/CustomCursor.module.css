@@ -1,0 +1,56 @@
+.dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background: var(--c-white);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform;
+}
+
+.ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--c-border-strong);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  mix-blend-mode: difference;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.35s var(--ease-out), height 0.35s var(--ease-out), background 0.35s var(--ease-out), border-color 0.35s var(--ease-out);
+  will-change: transform;
+}
+
+.hover {
+  width: 64px;
+  height: 64px;
+  background: rgba(245, 245, 247, 0.08);
+  border-color: transparent;
+}
+
+.text {
+  width: 96px;
+  height: 96px;
+  background: var(--c-accent);
+  border-color: transparent;
+  color: #0a0a0a;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.textLabel { text-align: center; }
+
+@media (max-width: 900px) {
+  .dot, .ring { display: none; }
+}

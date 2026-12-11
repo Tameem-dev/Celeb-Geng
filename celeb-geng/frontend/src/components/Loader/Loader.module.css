@@ -1,0 +1,44 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--c-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  color: var(--c-white);
+}
+
+.barTrack {
+  width: 220px;
+  height: 2px;
+  background: var(--c-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--c-accent), var(--c-accent-2));
+  box-shadow: 0 0 12px var(--c-accent-glow);
+}
+
+.percent {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--c-white-dim);
+  letter-spacing: 0.08em;
+}
+
+.logoImg { width: min(300px, 62vw); mix-blend-mode: lighten; }

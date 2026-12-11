@@ -1,0 +1,8 @@
+.list { display: flex; flex-wrap: wrap; gap: 12px; margin: 4px 0 14px; }
+.thumb { width: 108px; display: grid; gap: 6px; text-decoration: none; color: var(--c-white-dim); }
+.thumb img, .thumb > span { width: 108px; height: 140px; object-fit: cover; border-radius: 10px; border: 1px solid var(--c-border-strong); background: var(--c-panel-2); display: grid; place-items: center; font-size: 0.75rem; }
+.thumb:hover img, .thumb:hover > span { border-color: var(--c-accent); }
+.thumb small { font-size: 0.68rem; font-family: var(--font-mono); }
+.pdf { font-weight: 700; font-size: 1.1rem !important; color: var(--c-accent); }
+.upload { border-top: 1px solid var(--c-border); margin-top: 16px; padding-top: 16px; }
+.ok { color: #4ade80; font-weight: 600; margin-bottom: 10px; font-size: 0.92rem; }
